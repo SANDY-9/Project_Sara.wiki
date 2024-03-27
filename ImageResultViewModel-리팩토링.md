@@ -1,4 +1,4 @@
-### ImageResultViewModel 리팩토링
+### [🔗 ImageResultViewModel 리팩토링](https://github.com/SANDY-9/Project_Sara/commit/8f6ef1a116bf8d216a9ac10e95f68a22ec52c993)
 <br>
 
 **AS-IS**) <br>
@@ -10,3 +10,4 @@
 
 **EFFECT)** 
 - ImageUploadViewModel을 ImageUploadFragment, ImageResultFragment가 공유하며 생긴 의존성 문제 해결
+
